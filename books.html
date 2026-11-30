@@ -105,7 +105,7 @@
     .nav-links a[aria-current="page"]::after {
       content: "";
       position: absolute;
-      bottom: -1px;
+      bottom: 7px;
       left: 50%;
       width: 10px;
       height: 10px;
@@ -212,33 +212,14 @@
     }
 
     .book-cover {
+      display: block;
       width: 145px;
-      height: 178px;
+      aspect-ratio: 3 / 4;
+      height: auto;
       margin: 0 auto;
-      position: relative;
+      object-fit: cover;
       transform: translateX(14px);
-      background: linear-gradient(92deg, #dddcd8, #faf9f5 16%, #eeece8 90%);
       box-shadow: 5px 6px 9px rgba(55, 42, 36, .18);
-    }
-
-    .book-cover::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 0;
-      bottom: 0;
-      width: 14px;
-      background: linear-gradient(90deg, #aaa9a5, #f1efeb 60%, #d3d0c9);
-    }
-
-    .book-cover::after {
-      content: "◇";
-      position: absolute;
-      inset: 0;
-      display: grid;
-      place-items: center;
-      color: var(--gold);
-      font-size: 34px;
     }
 
     .label {
@@ -692,7 +673,7 @@
 
       .book-cover {
         width: 105px;
-        height: 145px;
+        transform: none;
       }
 
       .featured .sigil {
@@ -725,6 +706,10 @@
 
       .nav-links a {
         padding-bottom: 10px;
+      }
+
+      .nav-links a[aria-current="page"]::after {
+        display: none;
       }
 
       .intro-inner {
@@ -767,6 +752,14 @@
 
       .actions {
         justify-content: center;
+        align-items: stretch;
+        width: 100%;
+      }
+
+      .actions .button {
+        width: 100%;
+        min-width: 0;
+        overflow-wrap: anywhere;
       }
 
       .book-row {
@@ -796,6 +789,21 @@
         text-align: center;
         gap: 10px;
         padding: 20px;
+      }
+
+      .newsletter .kit-form-wrap {
+        grid-column: auto;
+        width: 100%;
+      }
+
+      .newsletter .formkit-form[data-uid="0b2364b89b"] .formkit-fields {
+        flex-direction: column;
+      }
+
+      .newsletter .formkit-form[data-uid="0b2364b89b"] .formkit-submit {
+        width: 100%;
+        max-width: 100%;
+        white-space: normal;
       }
 
       .newsletter-crystal {
@@ -843,7 +851,7 @@
     <section class="shell" id="books">
       <article class="featured">
         <div class="featured-number" aria-label="Book One">I</div>
-        <div class="book-cover" role="img" aria-label="Fractured Light cover placeholder"></div>
+        <img class="book-cover" src="book%201%20cover%20temp.png" alt="Fractured Light, Book One cover">
         <div>
           <div class="label">Featured Book</div>
           <h2>Fractured Light</h2>
