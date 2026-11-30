@@ -420,20 +420,14 @@
     }
 
     .book-placeholder {
+      display: block;
+      width: 100%;
       min-height: 200px;
+      aspect-ratio: 3 / 4;
+      height: auto;
+      object-fit: cover;
       border: 1px solid rgba(216, 180, 104, .7);
-      display: grid;
-      place-items: center;
-      text-align: center;
-      padding: 20px;
-      background: radial-gradient(circle at 50% 42%, rgba(109, 81, 173, .72), #0b0718 65%);
       box-shadow: 0 18px 45px rgba(0, 0, 0, .48);
-    }
-
-    .book-placeholder span {
-      font: 500 14px/1.8 var(--display);
-      letter-spacing: .16em;
-      color: var(--gold-light);
     }
 
     .book-copy h3 {
@@ -865,6 +859,7 @@
 
       .book-placeholder {
         width: min(230px, 100%);
+        min-height: 0;
       }
 
       .portrait-frame {
@@ -953,8 +948,7 @@
           <div class="section-label">Featured Book</div>
           <h2>THE SHARDS OF STARLIGHT: FRACTURED LIGHT</h2>
           <div class="book-feature">
-            <div class="book-placeholder" aria-label="Future book cover area"><span>Official Cover<br>Coming Soon</span>
-            </div>
+            <img class="book-placeholder" src="book%201%20cover%20temp.png" alt="Fractured Light, Book One cover">
             <div class="book-copy">
               <h3>Fractured Light</h3>
               <blockquote>“The Starlight has left the land and chosen you instead...”</blockquote>
