@@ -6,6 +6,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore the Shards of Starlight fantasy book series by Brittnay Sherrick.">
   <title>Books | Brittnay Sherrick</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Books | Brittnay Sherrick">
+  <meta property="og:description" content="Explore the Shards of Starlight fantasy book series by Brittnay Sherrick.">
+  <meta property="og:image"
+    content="https://raw.githubusercontent.com/brittnayjones40-lab/brittnaysherrick-website/main/images/book-1-cover.jpg">
+  <meta property="og:image:alt" content="Fractured Light, Book One cover">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Books | Brittnay Sherrick">
+  <meta name="twitter:description" content="Explore the Shards of Starlight fantasy book series by Brittnay Sherrick.">
+  <meta name="twitter:image"
+    content="https://raw.githubusercontent.com/brittnayjones40-lab/brittnaysherrick-website/main/images/book-1-cover.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -105,13 +117,13 @@
     .nav-links a[aria-current="page"]::after {
       content: "";
       position: absolute;
-      bottom: 7px;
+      bottom: 11px;
       left: 50%;
       width: 10px;
       height: 10px;
       border: 1px solid var(--gold);
       background: var(--paper);
-      transform: translate(-50%, 50%) rotate(45deg);
+      transform: translateX(-50%) rotate(45deg);
     }
 
     .intro {
@@ -656,6 +668,10 @@
         font-size: 9px;
       }
 
+      .nav-links a[aria-current="page"]::after {
+        display: none;
+      }
+
       .intro {
         padding-top: 28px;
       }
@@ -851,7 +867,7 @@
     <section class="shell" id="books">
       <article class="featured">
         <div class="featured-number" aria-label="Book One">I</div>
-        <img class="book-cover" src="book%201%20cover%20temp.png" alt="Fractured Light, Book One cover">
+        <img class="book-cover" src="images/book-1-cover.jpg" alt="Fractured Light, Book One cover">
         <div>
           <div class="label">Featured Book</div>
           <h2>Fractured Light</h2>

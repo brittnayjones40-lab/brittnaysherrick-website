@@ -7,6 +7,20 @@
     <meta name="description"
         content="Discover Fractured Light, Book One of The Shards of Starlight by Brittnay Sherrick.">
     <title>Fractured Light | Brittnay Sherrick</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Fractured Light | Brittnay Sherrick">
+    <meta property="og:description"
+        content="Discover Fractured Light, Book One of The Shards of Starlight by Brittnay Sherrick.">
+    <meta property="og:image"
+        content="https://raw.githubusercontent.com/brittnayjones40-lab/brittnaysherrick-website/main/images/book-1-cover.jpg">
+    <meta property="og:image:alt" content="Fractured Light, Book One cover">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fractured Light | Brittnay Sherrick">
+    <meta name="twitter:description"
+        content="Discover Fractured Light, Book One of The Shards of Starlight by Brittnay Sherrick.">
+    <meta name="twitter:image"
+        content="https://raw.githubusercontent.com/brittnayjones40-lab/brittnaysherrick-website/main/images/book-1-cover.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -131,13 +145,13 @@
         .nav-links a[aria-current="page"]::after {
             content: "";
             position: absolute;
-            bottom: 7px;
+            bottom: 11px;
             left: 50%;
             width: 10px;
             height: 10px;
             border: 1px solid var(--gold);
             background: var(--paper);
-            transform: translate(-50%, 50%) rotate(45deg)
+            transform: translateX(-50%) rotate(45deg)
         }
 
         main {
@@ -706,6 +720,10 @@
                 font-size: 8px
             }
 
+            .nav-links a[aria-current="page"]::after {
+                display: none
+            }
+
             .hero {
                 grid-template-columns: minmax(120px, .75fr) minmax(0, 1.25fr);
                 gap: 18px
@@ -837,7 +855,9 @@
             }
 
             .formkit-form[data-uid="0b2364b89b"] .formkit-submit {
-                width: 100% max-width: 100% white-space: normal
+                width: 100%;
+                max-width: 100%;
+                white-space: normal
             }
 
             .footer-row {
@@ -860,7 +880,7 @@
     <main>
         <div class="shell"><a class="back-link" href="books.html">← Back to Books</a>
             <section class="hero">
-                <img class="book-cover" src="book%201%20cover%20temp.png" alt="Fractured Light, Book One cover">
+                <img class="book-cover" src="images/book-1-cover.jpg" alt="Fractured Light, Book One cover">
                 <div class="hero-copy">
                     <div class="series">The Shards of Starlight</div>
                     <h1>Fractured Light</h1>
@@ -868,7 +888,7 @@
                     <p class="quote">The Starlight has left the land and chosen you instead.</p>
                     <p>Chosen by a power that should belong to the world, Avena must decide whether returning the
                         Starlight will save the Terranes... or destroy them.</p>
-                    <div class="status">Status: In Progress &nbsp; | &nbsp; Writing Now</div>
+                    <div class="status">Status: In Beta Reading</div>
                 </div><img class="crystal" src="images/hero-crystal.png" alt="Starlight crystal illustration">
             </section>
             <section class="section-card" id="about">
@@ -911,9 +931,10 @@
                 <div class="beta"><img class="beta-crystal" src="images/hero-crystal.png" alt="Small crystal">
                     <div>
                         <h3>Apply to Become a Beta Reader</h3>
-                        <p>Join the Starlight Society for updates and early reader opportunities.</p><a
-                            class="small-button dark"
-                            href="https://docs.google.com/forms/d/e/1FAIpQLScEVmbOXwpZNO2hjcanoDyYlw5TlTtSGj_OzxXhQAI8__OWaQ/viewform">Sign
+                        <p>Get an early look at Fractured Light and help shape the final book. Applications are open
+                            now.</p><a class="small-button dark"
+                            href="https://docs.google.com/forms/d/e/1FAIpQLScEVmbOXwpZNO2hjcanoDyYlw5TlTtSGj_OzxXhQAI8__OWaQ/viewform"
+                            target="_blank" rel="noopener">Sign
                             Up Now</a>
                     </div>
                 </div>
